@@ -1,0 +1,26 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Visual Studio files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+*.env
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Backup & temp files
+*.bak
+*.tmp

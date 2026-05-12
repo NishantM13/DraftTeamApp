@@ -1,0 +1,25 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files (secrets)
+*.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Frontend dependencies & builds
+/DraftTeamFrontend/node_modules
+/DraftTeamFrontend/dist
+/DraftTeamFrontend/coverage
+
+# Backend dependencies & builds
+/DraftTeam/node_modules
+/DraftTeam/bin
+/DraftTeam/obj
+/DraftTeam/logs
